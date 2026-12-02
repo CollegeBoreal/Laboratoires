@@ -20,8 +20,7 @@ Se référer à ces pages, pour installer [PVE9](pve/v9) ou migrer de cette vers
 - Télécharger le fichier **ISO**
 
 ```bash
- curl https://enterprise.proxmox.com/iso/proxmox-ve_6.4-1.iso -o proxmox-ve_6.4-1.iso
- curl https://enterprise.proxmox.com/iso/proxmox-ve_9.3-1.iso proxmox-ve_9.3-1.iso
+ curl https://enterprise.proxmox.com/iso/proxmox-ve_9.3-1.iso -o proxmox-ve_9.3-1.iso
 ```
 ```powershell
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
