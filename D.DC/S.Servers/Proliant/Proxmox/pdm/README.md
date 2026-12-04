@@ -1,6 +1,6 @@
 # 🖥️ Datacenter Proxmox VE vs Proxmox Datacenter Manager (PDM)
 
-## 🎯 Réponse rapide
+## 🎯 What is the difference between the current PVE 9.3.1 Datacenter and the Proxmox Datacenter Manager?
 
 <image src=images/PVE_Dashboard.png width=50% height=50% > </image>
 
