@@ -2,6 +2,8 @@
 
 ## 🎯 Réponse rapide
 
+<image src=images/PVE_Dashboard.png width=50% height=50% > </image>
+
 **Non, le nœud « Datacenter » dans Proxmox VE 9.3.1 n'est pas la même chose que Proxmox Datacenter Manager (PDM).**
 
 Le **Datacenter** visible dans l'interface Proxmox VE est simplement le conteneur de configuration principal d'un **serveur Proxmox unique ou d'un cluster Proxmox**.
