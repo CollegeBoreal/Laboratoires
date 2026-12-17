@@ -3,6 +3,8 @@
 
 | Années                | Liens                                |
 |-----------------------|--------------------------------------|
+|:two::zero::two::seven:|                                      |
+|:snowman: Hiver        | https://github.com/CollegeBoreal/27H |
 |:two::zero::two::six:  |                                      |
 |:maple_leaf: Automne   | https://github.com/CollegeBoreal/26A |
 |:sunny: Été            | https://github.com/CollegeBoreal/26E |
